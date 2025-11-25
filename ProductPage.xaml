@@ -10,5 +10,31 @@
 
     <Grid>
         <Button Content="Ок" Click="Button_Click"/>
+
+        <ListView Name="ProductListView">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition></ColumnDefinition>
+                            <ColumnDefinition></ColumnDefinition>
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="50"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                    </Grid>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+            
+        </ListView>
+
+        <TextBlock Text="{Binding ProductName}"  Grid.Column="1" Grid.Row="0" HorizontalAlignment="Left" FontSize="20" TextWrapping="Wrap"/>
+        <TextBlock Text="{Binding ProductCost}" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Left" FontSize="20"/>
+        <TextBlock Text="{Binding ProductDescription}" Grid.Column="1" Grid.Row="1" HorizontalAlignment="Right" FontSize="20"/>
+        <TextBlock Grid.Column="1" Grid.Row="2" HorizontalAlignment="Left" FontSize="20"/>
+
     </Grid>
 </Page>
